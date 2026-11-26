@@ -1,4 +1,4 @@
-"""Dependency-light SVG charts and recruiter-facing analytical reports."""
+"""Dependency-light SVG charts and stakeholder-facing analytical reports."""
 
 from __future__ import annotations
 

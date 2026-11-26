@@ -1,5 +1,15 @@
 # Retail Credit Risk Early-Warning Analytics
 
+[![CI](https://github.com/Bheemeshd/retail-credit-risk-early-warning/actions/workflows/ci.yml/badge.svg)](https://github.com/Bheemeshd/retail-credit-risk-early-warning/actions/workflows/ci.yml) ![Python](https://img.shields.io/badge/Python-3.9%2B-3776AB?logo=python&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-SQLite-003B57?logo=sqlite&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-dashboard-FF4B4B?logo=streamlit&logoColor=white) ![Model](https://img.shields.io/badge/model-logistic_regression-6f42c1) ![License](https://img.shields.io/badge/license-MIT-64748b)
+
+> **⚡ At a glance**
+>
+> **Problem** — A retail bank needs to spot loan accounts drifting into financial stress before they reach severe arrears.  
+> **What I built** — A monthly pipeline from seeded loan data to SQL portfolio views, an interpretable risk model with a purged temporal holdout, a model card and a ranked review queue.  
+> **Result** — **52,500** monthly snapshots · **€88.4m** exposure monitored · top-decile lift **3.08×** on the holdout.  
+> **Stack** — Python · SQL (CTEs, window functions) · SQLite · Streamlit · unittest · GitHub Actions  
+> **Run it** — `make setup && make pipeline && make dashboard` (details in [Reproduce locally](#reproduce-locally))
+
 An end-to-end retail-banking analytics case study that turns monthly account behavior into an
 auditable early-warning review queue. The repository demonstrates the work expected of a data
 analyst in a credit-risk team: data generation and controls, dimensional SQL, portfolio KPIs,
@@ -97,7 +107,7 @@ three-month target horizon and reduces train/holdout label-window overlap.
 ├── data/
 │   ├── raw/                      Seeded synthetic CSVs and provenance manifest
 │   └── processed/credit_risk.db  Reproducible SQLite analytical database
-├── docs/                         Architecture, dictionary, method, Notion case study
+├── docs/                         Architecture, dictionary, method, case study
 ├── reports/                      Executive memo, model card, selected SQL outputs
 ├── scripts/                      One-command pipeline and individual stages
 ├── sql/                          Schema, reusable views, decision-focused SQL
@@ -195,7 +205,7 @@ rate, customer-support outcomes, overrides, calibration, drift, and segment stab
 - Human review and customer-support safeguards remain mandatory; a model score is not a decision.
 
 See [methodology](docs/methodology.md), [data dictionary](docs/data_dictionary.md),
-[architecture](docs/architecture.md), and the [Notion-ready case study](docs/notion_case_study.md).
+[architecture](docs/architecture.md), and the [Case study](docs/case_study.md).
 
 ## Portfolio-ready talking points
 
@@ -210,3 +220,7 @@ See [methodology](docs/methodology.md), [data dictionary](docs/data_dictionary.m
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+---
+
+<p align="center">Part of <a href="https://github.com/Bheemeshd">Bheemesh Dhanunjaya’s analytics portfolio</a> · <a href="https://www.linkedin.com/in/bheemeshdhanunjaya">LinkedIn</a></p>

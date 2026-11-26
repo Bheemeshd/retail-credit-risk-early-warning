@@ -86,13 +86,13 @@ reproducible analytical system and a defensible validation/governance approach.
 
 ## Key visual outputs
 
-Add these generated repository assets as image blocks in Notion:
+Generated visual outputs in this repository:
 
 1. **artifacts/dashboard_preview.svg** — end-user product preview
-2. **artifacts/charts/portfolio_risk_trend.svg** — arrears and target movement
-3. **artifacts/charts/feature_importance.svg** — signed standardized model drivers
-4. **artifacts/charts/holdout_calibration.svg** — predicted versus observed synthetic risk
-5. **artifacts/charts/latest_risk_tier_exposure.svg** — latest exposure by action tier
+2. **artifacts/portfolio_risk_trend.svg** — arrears and target movement
+3. **artifacts/feature_importance.svg** — signed standardized model drivers
+4. **artifacts/holdout_calibration.svg** — predicted versus observed synthetic risk
+5. **artifacts/latest_risk_tier_exposure.svg** — latest exposure by action tier
 
 ## What I would do next in a bank
 
@@ -115,10 +115,3 @@ overrides, complaints, and customer-support outcomes.
 ## Repository
 
 Replace this line after publishing: **GitHub repository → [add public repository URL]**
-
-## CV bullet
-
-Built an end-to-end synthetic retail-credit early-warning analytics product using Python, SQL,
-SQLite, and Streamlit; designed portfolio/roll-rate KPIs, an interpretable logistic model with a
-purged temporal holdout, a ranked analyst queue, automated tests, CI, executive reporting, and
-documented model-risk and responsible-use controls.
